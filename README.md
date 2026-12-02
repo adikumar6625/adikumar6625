@@ -11,7 +11,7 @@ I'm a developer working across web development and applied ML — building full-
 
 #### 🚀 Featured Projects
 
-**[microservices-ai-project](https://github.com/adikumar6625/microservices-ai-project)**
+**[Nexus - Smart Support Platform](https://github.com/adikumar6625/microservices-ai-project)**
 A microservices-based project integrating AI components. *(Add a 1-2 line description here on what problem it solves.)*
 
 **[Movie-Recommender](https://github.com/adikumar6625/Movie-Recommender)**
