@@ -14,15 +14,13 @@ I'm a developer working across web development and applied ML — building full-
 **[Nexus - Smart Support Platform](https://github.com/adikumar6625/microservices-ai-project)**
 A microservices-based project integrating AI components. *(Add a 1-2 line description here on what problem it solves.)*
 
-**[Movie-Recommender](https://github.com/adikumar6625/Movie-Recommender)**
-A movie recommendation system built with Jupyter Notebook. *(Add details: what algorithm — collaborative filtering, content-based, etc.)*
-
 **[student-performance-predictor](https://github.com/adikumar6625/student-performance-predictor)**
 A JavaScript-based tool for predicting student performance. *(Add details: what inputs/features it uses.)*
 
-**[Spotify-Web-Player-Clone](https://github.com/adikumar6625/Spotify-Web-Player-Clone)**
-Responsive clone of Spotify's web interface built with HTML5 and CSS3 — Flexbox layouts, reusable playlist cards, and a full sidebar/player UI.
----
+
+**[Movie-Recommender](https://github.com/adikumar6625/Movie-Recommender)**
+A movie recommendation system built with Jupyter Notebook. *(Add details: what algorithm — collaborative filtering, content-based, etc.)*
+
 
 #### 🧩 Problem Solving
 
