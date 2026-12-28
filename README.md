@@ -1,40 +1,61 @@
-### Hi, I'm Aditya Kumar👋
+# Hi, I'm Aditya Kumar 👋
+
+### Full-Stack Developer | Applied ML Enthusiast | Problem Solver
 
 I'm a developer working across web development and applied ML — building full-stack projects, ML predictors, and exploring microservices architecture with AI.
 
-- 🔭 Currently working on: **microservices-ai-project**
-- 🌱 Currently learning: Distributed systems & Rust
-- 💡 Interested in: Machine Learning, Web Development, Microservices
-- 📫 Reach me: adikumar2089@gmail.com
+- 🔭 Currently working on **HireReach & Microservices AI Projects**
+- 🌱 Currently learning **Distributed Systems & Rust**
+- 💡 Interested in **Machine Learning, Web Development & Microservices**
+- 🧠 Solved **450+ Data Structures & Algorithms problems**
+- 📫 Reach me: **adikumar2089@gmail.com**
 
 ---
 
-#### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-**[Nexus - Smart Support Platform](https://github.com/adikumar6625/microservices-ai-project)**
-A microservices-based project integrating AI components. *(Add a 1-2 line description here on what problem it solves.)*
+### 1. [HireReach](https://github.com/adikumar6625/HireReach)
+An automated cold-email outreach platform designed to simplify job applications by helping candidates send personalized emails to recruiters with their skills, education, and resume links.
 
-**[student-performance-predictor](https://github.com/adikumar6625/student-performance-predictor)**
-A JavaScript-based tool for predicting student performance. *(Add details: what inputs/features it uses.)*
+### 2. [Nexus – Smart Support Platform](https://github.com/adikumar6625/Nexus---Smart-Support-Platform)
+A microservices-based platform integrating AI components to improve customer support workflows and streamline query management.
 
+### 3. [Internship Tracker](https://github.com/adikumar6625/internship-tracker)
+A Python-based project focused on tracking and managing internship-related information and opportunities.
 
-**[Movie-Recommender](https://github.com/adikumar6625/Movie-Recommender)**
-A movie recommendation system built with Jupyter Notebook. *(Add details: what algorithm — collaborative filtering, content-based, etc.)*
+### 4. [Student Performance Predictor](https://github.com/adikumar6625/student-performance-predictor)
+A JavaScript-based application focused on predicting student academic performance using relevant input features.
 
+### 5. [Movie Recommender](https://github.com/adikumar6625/Movie-Recommender)
+A movie recommendation system built using Jupyter Notebook, exploring data analysis and recommendation techniques.
 
-#### 🧩 Problem Solving
+### 6. [Personal Portfolio](https://github.com/adikumar6625/portfolio)
+A personal portfolio website showcasing projects, technical skills, and development experience.
 
-I've solved **450+ Data Structures & Algorithms problems** across platforms like LeetCode, GeeksforGeeks, and Codeforces — covering arrays, strings, trees, graphs, dynamic programming, and more.
+---
+
+## 🧩 Problem Solving
+
+🏆 **600+ DSA Problems Solved**
+
+Practicing Data Structures and Algorithms across:
+- LeetCode
+- GeeksforGeeks
+- Codeforces
+
+**Topics Covered:**
+- Arrays & Strings
+- Linked Lists & Stacks
+- Trees & Graphs
+- Binary Search
+- Dynamic Programming
+- Recursion & Backtracking
 
 ![DSA](https://img.shields.io/badge/DSA_Problems_Solved-450%2B-success?style=for-the-badge)
 
-*(Optional: add your actual LeetCode/GFG profile links below so people can verify)*
-<!-- - 🔗 [LeetCode](https://leetcode.com/yourusername) -->
-<!-- - 🔗 [GeeksforGeeks](https://auth.geeksforgeeks.org/user/yourusername) -->
-
 ---
 
-#### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 **Languages**
 
@@ -52,12 +73,12 @@ I've solved **450+ Data Structures & Algorithms problems** across platforms like
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Data & ML**
+**Data & Machine Learning**
 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
 **Databases & Tools**
 
@@ -69,11 +90,38 @@ I've solved **450+ Data Structures & Algorithms problems** across platforms like
 
 ---
 
-#### 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=adikumar6625&show_icons=true&theme=default)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adikumar6625&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adikumar6625&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adikumar6625&layout=compact)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adikumar6625&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adikumar6625&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="mailto:adikumar2089@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/adikumar6625">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <!-- Add your LinkedIn profile URL here -->
+</p>
 
 ---
 
